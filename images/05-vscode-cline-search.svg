@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1200" height="750" fill="#1e1e1e"/>
+
+  <!-- Title bar -->
+  <rect width="1200" height="32" fill="#3c3c3c"/>
+  <text x="14" y="20" fill="#cccccc" font-size="12">● Visual Studio Code</text>
+  <g transform="translate(1100,8)">
+    <rect width="12" height="12" fill="#3c3c3c"/>
+    <rect x="14" width="12" height="12" fill="#3c3c3c"/>
+    <rect x="28" width="12" height="12" fill="#3c3c3c"/>
+  </g>
+
+  <!-- Activity bar -->
+  <rect x="0" y="32" width="50" height="718" fill="#333333"/>
+  <g fill="#858585" font-size="22" text-anchor="middle">
+    <text x="25" y="75">📁</text>
+    <text x="25" y="120">🔍</text>
+    <text x="25" y="165">⎇</text>
+    <text x="25" y="210">▶</text>
+    <text x="25" y="255">🧩</text>
+    <rect x="0" y="280" width="50" height="40" fill="#1e1e1e"/>
+    <rect x="0" y="280" width="3" height="40" fill="#0078d4"/>
+    <text x="25" y="308" fill="#ffffff">🧩</text>
+  </g>
+
+  <!-- Extensions panel -->
+  <g transform="translate(50,32)">
+    <rect width="320" height="718" fill="#252526"/>
+    <text x="20" y="35" fill="#cccccc" font-size="13" font-weight="600" letter-spacing="1">EXTENSIONS</text>
+    <text x="290" y="35" fill="#cccccc" font-size="13">⋯</text>
+
+    <!-- Search box -->
+    <g transform="translate(16,50)">
+      <rect width="288" height="28" fill="#3c3c3c" stroke="#0078d4" rx="4"/>
+      <text x="10" y="19" fill="#cccccc" font-size="13">@id:ms-python.python</text>
+      <line x1="265" y1="0" x2="265" y2="28" stroke="#666" stroke-width="1"/>
+      <text x="277" y="19" fill="#cccccc" font-size="11" text-anchor="middle">⌄</text>
+    </g>
+
+    <!-- Active search "Cline" -->
+    <g transform="translate(16,86)">
+      <rect width="288" height="28" fill="#3c3c3c" stroke="#0078d4" stroke-width="2" rx="4"/>
+      <text x="10" y="19" fill="#ffffff" font-size="13">Cline</text>
+      <line x1="265" y1="0" x2="265" y2="28" stroke="#0078d4" stroke-width="1"/>
+      <text x="277" y="19" fill="#cccccc" font-size="11" text-anchor="middle">⌄</text>
+    </g>
+
+    <!-- Search results heading -->
+    <text x="20" y="135" fill="#cccccc" font-size="11" font-weight="600" letter-spacing="1">OTHER SUGGESTIONS</text>
+
+    <!-- Cline result row -->
+    <g transform="translate(0,150)">
+      <rect width="320" height="80" fill="#1e1e1e"/>
+      <g transform="translate(20,12)">
+        <!-- Cline icon -->
+        <rect width="48" height="48" fill="#1a1a1a" rx="8"/>
+        <circle cx="24" cy="24" r="20" fill="none" stroke="#7c3aed" stroke-width="2"/>
+        <circle cx="18" cy="20" r="3" fill="#7c3aed"/>
+        <circle cx="30" cy="20" r="3" fill="#7c3aed"/>
+        <path d="M16 30 Q24 36 32 30" stroke="#7c3aed" stroke-width="2" fill="none"/>
+      </g>
+      <text x="80" y="28" fill="#ffffff" font-size="14" font-weight="600">Cline</text>
+      <text x="80" y="46" fill="#cccccc" font-size="11">Cline Bot | ⭐ 4.8 (1,234 reviews)</text>
+      <text x="80" y="62" fill="#cccccc" font-size="11">Autonomous coding agent right in your IDE</text>
+    </g>
+
+    <!-- Other results -->
+    <g transform="translate(0,232)">
+      <rect width="320" height="76" fill="#252526"/>
+      <rect x="20" y="12" width="48" height="48" fill="#1a1a1a" rx="8"/>
+      <text x="44" y="42" fill="#ffffff" font-size="20" text-anchor="middle">📝</text>
+      <text x="80" y="28" fill="#ffffff" font-size="13" font-weight="600">Cline Power Coder</text>
+      <text x="80" y="46" fill="#cccccc" font-size="11">PowerCoder Team</text>
+      <text x="80" y="62" fill="#cccccc" font-size="11">Boost Cline with extra tools</text>
+    </g>
+
+    <g transform="translate(0,310)">
+      <rect width="320" height="76" fill="#252526"/>
+      <rect x="20" y="12" width="48" height="48" fill="#1a1a1a" rx="8"/>
+      <text x="44" y="42" fill="#ffffff" font-size="20" text-anchor="middle">⚡</text>
+      <text x="80" y="28" fill="#ffffff" font-size="13" font-weight="600">Cline Theme Pack</text>
+      <text x="80" y="46" fill="#cccccc" font-size="11">Sora Themes</text>
+      <text x="80" y="62" fill="#cccccc" font-size="11">10+ matching color schemes</text>
+    </g>
+  </g>
+
+  <!-- Main editor area with empty welcome -->
+  <g transform="translate(370,32)">
+    <rect width="830" height="32" fill="#2d2d2d"/>
+    <text x="14" y="20" fill="#cccccc" font-size="12">Extensions</text>
+    <rect y="32" width="830" height="686" fill="#1e1e1e"/>
+
+    <g transform="translate(330,150)">
+      <text fill="#cccccc" font-size="22" font-weight="300" text-anchor="middle">Extensions</text>
+      <text y="28" fill="#858585" font-size="13" text-anchor="middle">Search and install extensions to add new languages, themes,</text>
+      <text y="46" fill="#858585" font-size="13" text-anchor="middle">debuggers, and tools to VS Code.</text>
+    </g>
+  </g>
+
+  <!-- Highlight arrow -->
+  <g transform="translate(390,110)">
+    <path d="M 0 0 Q 50 -20 0 30" stroke="#f0b429" stroke-width="3" fill="none"/>
+    <polygon points="-5,25 5,30 0,40" fill="#f0b429"/>
+    <text x="20" y="-15" fill="#f0b429" font-size="16" font-weight="700">Type "Cline" here</text>
+  </g>
+</svg>

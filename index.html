@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A complete visual walkthrough: from a brand-new GitHub account to a deployed portfolio website on Vercel — using VS Code, Cline AI, Git, and Vercel." />
+  <title>From Code to Live — Visual Guide for Beginners</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🚀%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============== HERO ============== -->
+  <header class="hero">
+    <div class="hero-inner">
+      <span class="hero-tag">Step-by-step visual guide</span>
+      <h1>From Code to Live</h1>
+      <p class="hero-sub">
+        A complete walkthrough that takes you from a brand-new GitHub account
+        to a fully deployed portfolio website — using VS&nbsp;Code, Cline AI,
+        Git, and Vercel.
+      </p>
+      <div class="meta-row">
+        <span class="pill">🧠 Cline AI</span>
+        <span class="pill">💻 VS Code</span>
+        <span class="pill">🔀 Git &amp; GitHub</span>
+        <span class="pill">▲ Vercel</span>
+        <span class="pill">⏱ ~25 min</span>
+      </div>
+      <a href="#step-1" class="hero-cta">Start the tutorial ↓</a>
+    </div>
+  </header>
+
+  <!-- ============== TABLE OF CONTENTS ============== -->
+  <nav class="toc" aria-label="Table of contents">
+    <div class="container">
+      <h2>📋 Table of contents</h2>
+      <ol id="toc-list">
+        <li><a href="#step-1">Create a GitHub account</a></li>
+        <li><a href="#step-2">Download &amp; install VS Code</a></li>
+        <li><a href="#step-3">Install the Cline extension</a></li>
+        <li><a href="#step-4">Generate your portfolio with Cline</a></li>
+        <li><a href="#step-5">Save the files and review</a></li>
+        <li><a href="#step-6">Initialize a Git repository</a></li>
+        <li><a href="#step-7">Create a GitHub repo &amp; push your code</a></li>
+        <li><a href="#step-8">Stage, commit &amp; push from VS Code</a></li>
+        <li><a href="#step-9">Create a Vercel account</a></li>
+        <li><a href="#step-10">Import your GitHub repository to Vercel</a></li>
+        <li><a href="#step-11">Configure (Framework = Other) &amp; deploy</a></li>
+        <li><a href="#step-12">Get your live URL &amp; verify</a></li>
+        <li><a href="#step-13">Bonus: auto-deploy on every push</a></li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- ============== PROGRESS BAR ============== -->
+  <div class="progress-bar" aria-hidden="true">
+    <div class="progress-bar-fill" id="progressFill"></div>
+  </div>
+
+  <main class="container">
+
+    <!-- ============ STEP 1 ============ -->
+    <section class="step" id="step-1" data-step="1">
+      <div class="step-header">
+        <div class="step-num">1</div>
+        <div>
+          <h2>Create a GitHub account</h2>
+          <p class="lead">GitHub is the cloud home for your code. Vercel will pull your code from here when it deploys your site. Signing up is free.</p>
+        </div>
+      </div>
+
+      <figure class="screenshot">
+        <img src="images/01-github-home.svg" alt="GitHub homepage with the Sign up button highlighted" loading="lazy" />
+        <figcaption>Open <a href="https://github.com" target="_blank" rel="noopener">github.com</a> and click the green <strong>Sign up</strong> button.</figcaption>
+      </figure>
+
+      <ol class="howto">
+        <li>Go to <a href="https://github.com" target="_blank" rel="noopener"><b>github.com</b></a> and click <b>Sign up</b> (top-right).</li>
+        <li>Enter your <b>email address</b> and click <b>Continue</b>.</li>
+        <li>Create a <b>password</b> (8+ characters, include a number).</li>
+        <li>Choose a <b>username</b> — this will be in your public URL, so pick something clean like <code>your-name</code>.</li>
+        <li>Verify you're human with the puzzle, then enter the <b>6-digit code</b> GitHub emails you.</li>
+        <li>Choose the <b>Free</b> plan when asked.</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/02-github-signup-form.svg" alt="GitHub signup form with email, password, and username fields" loading="lazy" />
+        <figcaption>Fill in email, password and a username — the username is permanent.</figcaption>
+      </figure>
+
+      <figure class="screenshot">
+        <img src="images/03-github-verify.svg" alt="GitHub email verification screen showing a 6-digit code" loading="lazy" />
+        <figcaption>Check your email for a 6-digit code and enter it on the GitHub page.</figcaption>
+      </figure>
+
+      <div class="callout tip">
+        <span class="icon">💡</span>
+        <div>
+          <strong>Pick a clean username.</strong>
+          <p>Your username will appear in every public URL of your code — and in your final Vercel URL. Pick something simple and professional, like <code>jane-doe</code>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STEP 2 ============ -->
+    <section class="step" id="step-2" data-step="2">
+      <div class="step-header">
+        <div class="step-num">2</div>
+        <div>
+          <h2>Download &amp; install VS Code</h2>
+          <p class="lead">VS Code is the free editor where you'll write and edit your portfolio. It's made by Microsoft and works on Windows, Mac and Linux.</p>
+        </div>
+      </div>
+
+      <figure class="screenshot">
+        <img src="images/04-vscode-download.svg" alt="Visual Studio Code download page with a big blue Download button" loading="lazy" />
+        <figcaption>Go to <a href="https://code.visualstudio.com" target="_blank" rel="noopener">code.visualstudio.com</a> and click the big blue <strong>Download for Windows</strong> button.</figcaption>
+      </figure>
+
+      <ol class="howto">
+        <li>Download the installer from the official site.</li>
+        <li>Run the <b>.exe</b> file you downloaded.</li>
+        <li>Accept the license, then on the next screens make sure <b>"Add to PATH"</b> is checked ✅.</li>
+        <li>Click <b>Install</b>, then <b>Finish</b>.</li>
+        <li>Open VS Code from your Start menu.</li>
+      </ol>
+
+      <div class="callout note">
+        <span class="icon">💻</span>
+        <div>
+          <strong>On macOS or Linux?</strong>
+          <p>The steps are the same — just download the Mac or Linux installer instead. "Add to PATH" isn't shown on Mac, but the app is added to your Applications folder automatically.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STEP 3 ============ -->
+    <section class="step" id="step-3" data-step="3">
+      <div class="step-header">
+        <div class="step-num">3</div>
+        <div>
+          <h2>Install the Cline extension</h2>
+          <p class="lead">Cline is an AI assistant that lives inside VS Code. It can create files, edit code, and run terminal commands from a plain-English prompt.</p>
+        </div>
+      </div>
+
+      <ol class="howto">
+        <li>In VS Code, click the <b>Extensions</b> icon in the left sidebar (it looks like four squares, one separated).</li>
+        <li>Type <code>Cline</code> in the search box at the top of the panel.</li>
+        <li>Find <b>Cline</b> by <i>Cline Bot</i> (it has a purple robot icon) and click <b>Install</b>.</li>
+        <li>Once installed, click the Cline icon (also in the left sidebar) to open the chat panel.</li>
+        <li>The first time you open Cline it will ask you to sign in — choose <b>Sign in</b> via your preferred provider to get a free tier.</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/05-vscode-cline-search.svg" alt="VS Code Extensions panel searching for Cline" loading="lazy" />
+        <figcaption>Step 3 — Search for <code>Cline</code> in the Extensions panel and click <strong>Install</strong>.</figcaption>
+      </figure>
+
+      <figure class="screenshot">
+        <img src="images/06-cline-installed.svg" alt="Cline extension installed and ready to use in VS Code" loading="lazy" />
+        <figcaption>Cline is now installed. Open the chat panel by clicking the Cline icon in the sidebar.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ STEP 4 ============ -->
+    <section class="step" id="step-4" data-step="4">
+      <div class="step-header">
+        <div class="step-num">4</div>
+        <div>
+          <h2>Generate your portfolio with Cline</h2>
+          <p class="lead">Now the fun part: tell Cline what you want and watch it write the code for you.</p>
+        </div>
+      </div>
+
+      <ol class="howto">
+        <li>Click the Cline icon in the left sidebar to open the chat panel.</li>
+        <li>In the input box at the bottom, paste the prompt below (or write your own).</li>
+        <li>Press <kbd>Enter</kbd> to send.</li>
+        <li>Cline will show a plan. Click <b>Approve &amp; Continue</b> when it asks for permission.</li>
+      </ol>
+
+      <p><b>📋 Copy-paste this prompt into Cline:</b></p>
+      <button class="copy-btn" data-copy-target="cline-prompt" aria-label="Copy prompt">
+        <span class="copy-icon">📋</span> <span class="copy-label">Copy</span>
+      </button>
+      <pre id="cline-prompt"><code><span class="c-comment"># Create a portfolio website with these files:</span>
+- <span class="c-key">index.html</span> — main page with a header, about section,
+  three project cards, and a contact form
+- <span class="c-key">style.css</span> — clean modern design with a gradient
+  header, rounded cards, and a mobile-friendly layout
+- <span class="c-key">script.js</span> — basic form validation
+
+Use plain HTML, CSS, and JavaScript only.
+No frameworks, no build tools.</code></pre>
+
+      <figure class="screenshot">
+        <img src="images/07-cline-prompt.svg" alt="Cline chat panel showing the prompt being typed" loading="lazy" />
+        <figcaption>Type the prompt at the bottom of the Cline panel and press <kbd>Enter</kbd>.</figcaption>
+      </figure>
+
+      <figure class="screenshot">
+        <img src="images/08-cline-result.svg" alt="Cline generated the index.html file with full code shown in the editor" loading="lazy" />
+        <figcaption>Cline creates the files directly in your project folder. The full code is shown in the editor.</figcaption>
+      </figure>
+
+      <div class="callout tip">
+        <span class="icon">💡</span>
+        <div>
+          <strong>Don't understand the code? That's fine.</strong>
+          <p>You don't have to know HTML/CSS/JS to use Cline. The AI writes the code for you. As you get more comfortable, you'll start to recognize patterns and learn the basics naturally.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STEP 5 ============ -->
+    <section class="step" id="step-5" data-step="5">
+      <div class="step-header">
+        <div class="step-num">5</div>
+        <div>
+          <h2>Save the files and review</h2>
+          <p class="lead">Cline saves the files automatically, but it's good practice to confirm. Then take a quick look at what was created.</p>
+        </div>
+      </div>
+
+      <ol class="howto">
+        <li>Open the <code>index.html</code> tab in the editor.</li>
+        <li>If you see a <b>dot ●</b> next to the filename, the file has unsaved changes.</li>
+        <li>Press <kbd>Ctrl</kbd>+<kbd>S</kbd> (Windows/Linux) or <kbd>⌘ Cmd</kbd>+<kbd>S</kbd> (Mac) to save. The dot becomes an <b>X</b>.</li>
+        <li>Open the <b>Explorer</b> panel (top icon in the sidebar) and confirm you see the three files Cline created.</li>
+      </ol>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="label">📄 index.html</div>
+          The main page — header, about, projects, contact form.
+        </div>
+        <div class="info-card">
+          <div class="label">🎨 style.css</div>
+          All the visual styling: colors, fonts, layout.
+        </div>
+        <div class="info-card">
+          <div class="label">⚙️ script.js</div>
+          Interactive behavior — form validation, etc.
+        </div>
+      </div>
+
+      <div class="callout tip">
+        <span class="icon">👀</span>
+        <div>
+          <strong>Preview your site (optional but recommended).</strong>
+          <p>Install the <b>Live Server</b> extension in VS Code, then right-click <code>index.html</code> → <b>Open with Live Server</b>. Your browser will open and auto-reload every time you save a change.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STEP 6 ============ -->
+    <section class="step" id="step-6" data-step="6">
+      <div class="step-header">
+        <div class="step-num">6</div>
+        <div>
+          <h2>Initialize a Git repository</h2>
+          <p class="lead">Git is a version control system — it remembers every change you ever make. Before sending your code to GitHub, you need to turn your folder into a Git "repository".</p>
+        </div>
+      </div>
+
+      <ol class="howto">
+        <li>Open <b>File Explorer</b> on your computer and navigate to your <code>my-portfolio</code> folder.</li>
+        <li>Right-click in the empty space inside the folder and choose <b>Open Git Bash here</b>.</li>
+        <li>A black terminal window opens — that's Git Bash.</li>
+        <li>Type this command and press <kbd>Enter</kbd>:
+          <pre><code><span class="c-cmd">git init</span></code></pre>
+        </li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/09-git-bash-init.svg" alt="Git Bash terminal showing git init command output" loading="lazy" />
+        <figcaption>Step 6.4 — Running <code>git init</code> creates a hidden <code>.git</code> folder that stores your version history.</figcaption>
+      </figure>
+
+      <ol class="howto" start="5">
+        <li>Now stage your files (this tells Git "I want to include these in my next snapshot"):
+          <pre><code><span class="c-cmd">git add</span> <span class="c-flag">.</span></code></pre>
+        </li>
+        <li>Then create your first commit (a saved snapshot with a description):
+          <pre><code><span class="c-cmd">git commit</span> <span class="c-flag">-m</span> <span class="c-str">"Initial portfolio site"</span></code></pre>
+        </li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/10-git-add-commit.svg" alt="Git Bash showing git add and git commit commands" loading="lazy" />
+        <figcaption>Step 6.5–6.6 — Stage the files and commit them. You should see "3 files changed, 142 insertions".</figcaption>
+      </figure>
+
+      <div class="callout warn">
+        <span class="icon">⚠️</span>
+        <div>
+          <strong>If Git says "Please tell me who you are"</strong>
+          <p>The first time you use Git, you need to set your name and email. Run these two lines (replace with your own info), then re-run <code>git commit</code>:</p>
+          <pre style="margin-top:8px"><code><span class="c-cmd">git config</span> <span class="c-flag">--global</span> user.name  <span class="c-str">"Your Name"</span>
+<span class="c-cmd">git config</span> <span class="c-flag">--global</span> user.email <span class="c-str">"you@example.com"</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STEP 7 ============ -->
+    <section class="step" id="step-7" data-step="7">
+      <div class="step-header">
+        <div class="step-num">7</div>
+        <div>
+          <h2>Create a GitHub repo &amp; push your code</h2>
+          <p class="lead">Now create a remote "home" for your code on GitHub and upload everything you just committed.</p>
+        </div>
+      </div>
+
+      <h3>7.1 — Create the repository on GitHub</h3>
+      <ol class="howto">
+        <li>In GitHub, click the <b>+</b> icon (top-right) and choose <b>New repository</b>.</li>
+        <li>Name it <code>my-portfolio</code>.</li>
+        <li>Choose <b>Public</b> (Vercel needs access to it on the free tier).</li>
+        <li>Leave <i>Add a README</i> <b>unchecked</b> — you already have local files.</li>
+        <li>Click <b>Create repository</b>.</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/11-github-new-repo.svg" alt="GitHub new repository form with name and visibility fields" loading="lazy" />
+        <figcaption>Step 7.1 — The "Create a new repository" form. Name it <code>my-portfolio</code> and choose Public.</figcaption>
+      </figure>
+
+      <h3>7.2 — Push your code</h3>
+      <p>Back in Git Bash, run these three commands. Replace <code>jane-doe</code> with <i>your</i> GitHub username:</p>
+      <pre><code><span class="c-comment"># ① Tell Git where the remote repo lives</span>
+<span class="c-cmd">git remote add origin</span> <span class="c-str">https://github.com/jane-doe/my-portfolio.git</span>
+
+<span class="c-comment"># ② Rename the branch to "main" (GitHub's default)</span>
+<span class="c-cmd">git branch</span> <span class="c-flag">-M</span> main
+
+<span class="c-comment"># ③ Upload your code</span>
+<span class="c-cmd">git push</span> <span class="c-flag">-u</span> origin main</code></pre>
+
+      <figure class="screenshot">
+        <img src="images/12-git-push.svg" alt="Git Bash terminal showing successful git push to GitHub" loading="lazy" />
+        <figcaption>Step 7.2 — After <code>git push</code>, refresh your GitHub repo page and you'll see your files there.</figcaption>
+      </figure>
+
+      <div class="callout tip">
+        <span class="icon">🔐</span>
+        <div>
+          <strong>Sign-in popup</strong>
+          <p>The first time you push, a browser window will pop up asking you to sign in to GitHub. Approve it and your credentials are saved for future pushes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STEP 8 ============ -->
+    <section class="step" id="step-8" data-step="8">
+      <div class="step-header">
+        <div class="step-num">8</div>
+        <div>
+          <h2>Stage, commit &amp; push from VS Code (3 clicks)</h2>
+          <p class="lead">You don't have to use Git Bash every time. VS Code has a built-in panel that does everything with a click.</p>
+        </div>
+      </div>
+
+      <ol class="howto">
+        <li>Open <code>index.html</code> and make a small change — for example, change <code>Web Developer</code> to <code>Web Developer &amp; Designer</code>.</li>
+        <li>Save the file (<kbd>Ctrl</kbd>+<kbd>S</kbd>).</li>
+        <li>Click the <b>branch icon</b> in the left sidebar (or press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>G</kbd>). The Source Control panel opens.</li>
+        <li>You'll see <code>index.html</code> listed under <b>Changes</b> with a yellow <b>M</b> (modified).</li>
+        <li>Type a message in the box at the top, e.g. <code>Update portfolio tagline</code>.</li>
+        <li>Click the <b>✓ Commit</b> button.</li>
+        <li>Click the blue <b>⟳ Sync Changes</b> button to push to GitHub.</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/13-vscode-source-control.svg" alt="VS Code Source Control panel with commit message and modified files" loading="lazy" />
+        <figcaption>Step 8 — The Source Control panel: type a message, click Commit, then click Sync Changes.</figcaption>
+      </figure>
+
+      <figure class="screenshot">
+        <img src="images/14-vscode-push-success.svg" alt="VS Code showing successful push to GitHub with a green confirmation toast" loading="lazy" />
+        <figcaption>After pushing, you'll see a green confirmation toast: "Successfully pushed to origin/main".</figcaption>
+      </figure>
+
+      <div class="callout tip">
+        <span class="icon">⚡</span>
+        <div>
+          <strong>Even faster: <kbd>Ctrl</kbd> + <kbd>Enter</kbd></strong>
+          <p>After typing a commit message, this keyboard shortcut commits in one keystroke. Combine with the Sync button and you have a 2-step workflow.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STEP 9 ============ -->
+    <section class="step" id="step-9" data-step="9">
+      <div class="step-header">
+        <div class="step-num">9</div>
+        <div>
+          <h2>Create a Vercel account</h2>
+          <p class="lead">Vercel is the platform that takes your code from GitHub and turns it into a live website. It has a generous free tier and is the easiest way to deploy a static portfolio.</p>
+        </div>
+      </div>
+
+      <ol class="howto">
+        <li>Go to <a href="https://vercel.com/signup" target="_blank" rel="noopener"><b>vercel.com/signup</b></a>.</li>
+        <li>Click <b>Continue with GitHub</b> (the easiest option — it links your accounts).</li>
+        <li>Authorize Vercel to access your GitHub repositories.</li>
+        <li>You'll be redirected to the Vercel dashboard. You're all set!</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/15-vercel-signup.svg" alt="Vercel signup page with multiple sign-in options" loading="lazy" />
+        <figcaption>Step 9 — Click <strong>Continue with GitHub</strong> to sign up.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ STEP 10 ============ -->
+    <section class="step" id="step-10" data-step="10">
+      <div class="step-header">
+        <div class="step-num">10</div>
+        <div>
+          <h2>Import your GitHub repository to Vercel</h2>
+          <p class="lead">Tell Vercel which repository to deploy. This is just a few clicks.</p>
+        </div>
+      </div>
+
+      <ol class="howto">
+        <li>From the Vercel dashboard, click <b>Add New…</b> → <b>Project</b>.</li>
+        <li>Make sure the <b>GitHub</b> tab is selected at the top.</li>
+        <li>You'll see a list of all your GitHub repos. Find <code>my-portfolio</code>.</li>
+        <li>Click the <b>Import</b> button next to it.</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/16-vercel-import.svg" alt="Vercel import repository screen with list of GitHub repos" loading="lazy" />
+        <figcaption>Step 10 — The "Import Git Repository" screen. Click <strong>Import</strong> next to <code>my-portfolio</code>.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ STEP 11 ============ -->
+    <section class="step" id="step-11" data-step="11">
+      <div class="step-header">
+        <div class="step-num">11</div>
+        <div>
+          <h2>Configure the project &amp; deploy</h2>
+          <p class="lead">On the configure screen, set a few key things. For a plain HTML/CSS/JS portfolio, this is minimal.</p>
+        </div>
+      </div>
+
+      <ol class="howto">
+        <li><b>Project name</b> — keep <code>my-portfolio</code> or rename it. This becomes part of your URL.</li>
+        <li><b>Framework Preset</b> — open the dropdown and choose <b>Other</b>. ⚠️ This is the most important step for a vanilla HTML portfolio.</li>
+        <li><b>Build Command</b> and <b>Output Directory</b> — leave both <b>empty</b>. There's no build step for plain HTML.</li>
+        <li>Click the big <b>⚡ Deploy</b> button.</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/17-vercel-config.svg" alt="Vercel configure project screen with framework set to Other" loading="lazy" />
+        <figcaption>Step 11 — The configure screen. Framework Preset = <b>Other</b>. Everything else empty. Click <b>Deploy</b>.</figcaption>
+      </figure>
+
+      <div class="callout note">
+        <span class="icon">🤔</span>
+        <div>
+          <strong>What does "Other" do?</strong>
+          <p>When Vercel sees no build command, it treats your repository as a <i>static site</i>: every file is uploaded as-is and served from a global CDN. There's no Node.js, no bundler, nothing to configure — exactly what you want for plain HTML.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STEP 12 ============ -->
+    <section class="step" id="step-12" data-step="12">
+      <div class="step-header">
+        <div class="step-num">12</div>
+        <div>
+          <h2>Get your live URL &amp; verify it works</h2>
+          <p class="lead">Within 10–15 seconds of clicking Deploy, Vercel will show a success screen with your live URL. Click it to open your portfolio in a real browser.</p>
+        </div>
+      </div>
+
+      <figure class="screenshot">
+        <img src="images/18-vercel-success.svg" alt="Vercel deployment success screen with the live URL" loading="lazy" />
+        <figcaption>Step 12 — 🎉 Congratulations! Your site is live. The URL is highlighted at the top.</figcaption>
+      </figure>
+
+      <p><b>Your URL looks like this:</b></p>
+      <pre><code><span class="c-str">https://my-portfolio-</span><span class="c-key">&lt;your-username&gt;</span><span class="c-str">.vercel.app</span></code></pre>
+
+      <ol class="howto">
+        <li>Click the <b>📋 Copy</b> button next to the URL.</li>
+        <li>Open a new browser tab and paste the URL — or click <b>Visit Live Site</b>.</li>
+        <li>You should see your portfolio rendered exactly as it looked in the preview.</li>
+      </ol>
+
+      <figure class="screenshot">
+        <img src="images/19-live-site.svg" alt="The portfolio website rendered live in a browser" loading="lazy" />
+        <figcaption>Your portfolio is now live on the public internet, served from Vercel's global edge network.</figcaption>
+      </figure>
+
+      <h3>Quick verification</h3>
+      <ul class="checklist">
+        <li>Page loads in under 1 second.</li>
+        <li>Browser shows the lock icon 🔒 (HTTPS is automatic).</li>
+        <li>Your name, tagline, projects and contact form are all visible.</li>
+        <li>Resizing the browser makes the layout responsive.</li>
+      </ul>
+    </section>
+
+    <!-- ============ STEP 13 ============ -->
+    <section class="step" id="step-13" data-step="13">
+      <div class="step-header">
+        <div class="step-num">13</div>
+        <div>
+          <h2>Bonus: auto-deploy on every push</h2>
+          <p class="lead">The best part of this setup: Vercel is already watching your GitHub repo. Every time you <code>git push</code> in the future, your site will be redeployed automatically within seconds.</p>
+        </div>
+      </div>
+
+      <figure class="screenshot">
+        <img src="images/20-flow-diagram.svg" alt="Continuous deployment flow diagram showing VS Code to GitHub to Vercel to live site" loading="lazy" />
+        <figcaption>The continuous-deployment loop: edit → commit → push → live.</figcaption>
+      </figure>
+
+      <h3>Try it right now</h3>
+      <ol class="howto">
+        <li>Open <code>style.css</code> in VS Code and change the header background color.</li>
+        <li>Save, write a commit message in the Source Control panel, and click <b>Commit and Push</b>.</li>
+        <li>Open the Vercel dashboard — within seconds you'll see a new deployment starting.</li>
+        <li>Reload your live URL — the new style is already there. 🎉</li>
+      </ol>
+
+      <div class="callout tip">
+        <span class="icon">🎓</span>
+        <div>
+          <strong>You're done!</strong>
+          <p>You now have a complete end-to-end workflow: an AI-assisted editor (Cline), version control with Git/GitHub, and a free, automated deployment pipeline through Vercel. Update your portfolio anytime — push the changes, and the live site updates itself.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <div class="final-banner">
+      <h2>🚀 Your portfolio is live!</h2>
+      <p>Share the link below with friends, recruiters, or on social media. It will stay online as long as your Vercel account is active.</p>
+      <span class="url-pill">https://my-portfolio-&lt;your-username&gt;.vercel.app</span>
+    </div>
+
+  </main>
+
+  <button id="backToTop" class="back-to-top" aria-label="Back to top" title="Back to top">↑</button>
+
+  <footer>
+    <p>Tutorial written for beginners · Works on Windows, macOS, and Linux · Open <code>index.html</code> in any browser.</p>
+    <p>Made with ❤️ to help you ship your first project.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

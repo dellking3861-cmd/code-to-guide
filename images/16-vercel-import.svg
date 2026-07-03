@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1200" height="750" fill="#000000"/>
+
+  <!-- Top nav -->
+  <rect width="1200" height="60" fill="#0a0a0a" stroke="#1f1f1f"/>
+  <g transform="translate(48,18)">
+    <polygon points="0,12 12,0 24,12 12,24" fill="#ffffff"/>
+    <text x="36" y="20" fill="#ffffff" font-size="20" font-weight="700">Vercel</text>
+  </g>
+  <g transform="translate(1050,14)">
+    <circle cx="22" cy="22" r="22" fill="#3a3a3a"/>
+    <text x="22" y="28" fill="#ffffff" font-size="14" text-anchor="middle">JD</text>
+  </g>
+
+  <!-- Sidebar -->
+  <rect y="60" width="240" height="690" fill="#0a0a0a"/>
+  <g fill="#cccccc" font-size="14">
+    <text x="20" y="100" fill="#ffffff" font-weight="600">🏠 Overview</text>
+    <rect x="0" y="110" width="240" height="36" fill="#1a1a1a"/>
+    <text x="20" y="135" fill="#ffffff" font-weight="600">📦 Projects</text>
+    <text x="20" y="180">⚡ Deployments</text>
+    <text x="20" y="220">📊 Analytics</text>
+    <text x="20" y="260">⚙️ Settings</text>
+  </g>
+
+  <!-- Main content -->
+  <g transform="translate(280,90)">
+    <text x="0" y="20" fill="#a3a3a3" font-size="13">Your Projects /</text>
+    <text x="100" y="20" fill="#ffffff" font-size="13" font-weight="600">Import Git Repository</text>
+
+    <text x="0" y="65" fill="#ffffff" font-size="32" font-weight="700">Import Git Repository</text>
+
+    <!-- Source tabs -->
+    <g transform="translate(0,90)">
+      <rect width="140" height="40" fill="#1a1a1a" stroke="#ffffff" rx="6"/>
+      <text x="70" y="26" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="600">⚫ GitHub</text>
+    </g>
+    <g transform="translate(150,90)">
+      <rect width="120" height="40" fill="#0a0a0a" stroke="#333" rx="6"/>
+      <text x="60" y="26" fill="#a3a3a3" font-size="14" text-anchor="middle">GitLab</text>
+    </g>
+    <g transform="translate(280,90)">
+      <rect width="140" height="40" fill="#0a0a0a" stroke="#333" rx="6"/>
+      <text x="70" y="26" fill="#a3a3a3" font-size="14" text-anchor="middle">Bitbucket</text>
+    </g>
+
+    <!-- Search box -->
+    <g transform="translate(0,160)">
+      <rect width="860" height="44" fill="#1a1a1a" stroke="#333" rx="6"/>
+      <text x="20" y="28" fill="#a3a3a3" font-size="14">🔍 Search repositories...</text>
+    </g>
+
+    <!-- Section title -->
+    <text x="0" y="240" fill="#a3a3a3" font-size="12" font-weight="600" letter-spacing="1">YOUR REPOSITORIES</text>
+
+    <!-- Repo row 1 (highlighted) -->
+    <g transform="translate(0,260)">
+      <rect width="860" height="90" fill="#1a1a1a" stroke="#f0b429" stroke-width="3" rx="8"/>
+      <rect x="0" y="0" width="4" height="90" fill="#f0b429"/>
+      <g transform="translate(28,24)">
+        <circle cx="14" cy="14" r="14" fill="#1a1a1a" stroke="#666"/>
+        <text x="14" y="20" fill="#a3a3a3" font-size="14" text-anchor="middle">📁</text>
+      </g>
+      <text x="80" y="40" fill="#ffffff" font-size="17" font-weight="600">jane-doe / my-portfolio</text>
+      <text x="80" y="62" fill="#a3a3a3" font-size="13">HTML · Updated 5 minutes ago</text>
+      <text x="80" y="78" fill="#a3a3a3" font-size="11">Personal portfolio site built with HTML, CSS and JavaScript</text>
+      <g transform="translate(740,28)">
+        <rect width="100" height="36" fill="#ffffff" rx="6"/>
+        <text x="50" y="23" fill="#000000" font-size="14" text-anchor="middle" font-weight="600">Import</text>
+      </g>
+    </g>
+
+    <!-- Repo row 2 -->
+    <g transform="translate(0,370)">
+      <rect width="860" height="70" fill="#0a0a0a" stroke="#1a1a1a" rx="8"/>
+      <g transform="translate(28,20)">
+        <circle cx="14" cy="14" r="14" fill="#1a1a1a" stroke="#666"/>
+        <text x="14" y="20" fill="#a3a3a3" font-size="14" text-anchor="middle">📁</text>
+      </g>
+      <text x="80" y="36" fill="#ffffff" font-size="16" font-weight="500">jane-doe / todo-app</text>
+      <text x="80" y="56" fill="#a3a3a3" font-size="12">Next.js · Updated 2 days ago</text>
+      <g transform="translate(740,18)">
+        <rect width="100" height="36" fill="none" stroke="#333" rx="6"/>
+        <text x="50" y="23" fill="#ffffff" font-size="14" text-anchor="middle">Import</text>
+      </g>
+    </g>
+
+    <!-- Repo row 3 -->
+    <g transform="translate(0,450)">
+      <rect width="860" height="70" fill="#0a0a0a" stroke="#1a1a1a" rx="8"/>
+      <g transform="translate(28,20)">
+        <circle cx="14" cy="14" r="14" fill="#1a1a1a" stroke="#666"/>
+        <text x="14" y="20" fill="#a3a3a3" font-size="14" text-anchor="middle">📁</text>
+      </g>
+      <text x="80" y="36" fill="#ffffff" font-size="16" font-weight="500">jane-doe / blog-source</text>
+      <text x="80" y="56" fill="#a3a3a3" font-size="12">Astro · Updated 1 week ago</text>
+      <g transform="translate(740,18)">
+        <rect width="100" height="36" fill="none" stroke="#333" rx="6"/>
+        <text x="50" y="23" fill="#ffffff" font-size="14" text-anchor="middle">Import</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Highlight -->
+  <g transform="translate(330, 300)">
+    <path d="M 0 0 Q 100 -40 50 30" stroke="#f0b429" stroke-width="3" fill="none"/>
+    <polygon points="45,25 55,30 50,40" fill="#f0b429"/>
+    <text x="100" y="-15" fill="#f0b429" font-size="16" font-weight="700">Find my-portfolio and click Import</text>
+  </g>
+</svg>

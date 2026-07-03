@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1200" height="750" fill="#1e1e1e"/>
+  <rect width="1200" height="32" fill="#3c3c3c"/>
+  <text x="14" y="20" fill="#cccccc" font-size="12">● Visual Studio Code — Cline</text>
+
+  <!-- Activity bar -->
+  <rect x="0" y="32" width="50" height="718" fill="#333333"/>
+  <g fill="#858585" font-size="22" text-anchor="middle">
+    <text x="25" y="75">📁</text>
+    <text x="25" y="120">🔍</text>
+    <text x="25" y="165">⎇</text>
+    <text x="25" y="210">▶</text>
+    <rect x="0" y="280" width="50" height="40" fill="#1e1e1e"/>
+    <rect x="0" y="280" width="3" height="40" fill="#0078d4"/>
+    <text x="25" y="308" fill="#ffffff">🧩</text>
+  </g>
+
+  <!-- Extensions panel with Cline detail -->
+  <g transform="translate(50,32)">
+    <rect width="320" height="718" fill="#252526"/>
+
+    <g transform="translate(16,16)">
+      <rect width="288" height="28" fill="#3c3c3c" stroke="#0078d4" stroke-width="2" rx="4"/>
+      <text x="10" y="19" fill="#ffffff" font-size="13">Cline</text>
+    </g>
+
+    <!-- Selected result card -->
+    <g transform="translate(0,60)">
+      <rect width="320" height="640" fill="#1e1e1e"/>
+      <g transform="translate(20,20)">
+        <!-- Big Cline icon -->
+        <rect width="80" height="80" fill="#1a1a1a" rx="14"/>
+        <circle cx="40" cy="40" r="32" fill="none" stroke="#7c3aed" stroke-width="3"/>
+        <circle cx="30" cy="32" r="5" fill="#7c3aed"/>
+        <circle cx="50" cy="32" r="5" fill="#7c3aed"/>
+        <path d="M26 50 Q40 60 54 50" stroke="#7c3aed" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </g>
+      <text x="120" y="48" fill="#ffffff" font-size="20" font-weight="700">Cline</text>
+      <text x="120" y="68" fill="#cccccc" font-size="12">Cline Bot</text>
+      <text x="120" y="86" fill="#cccccc" font-size="11">⭐ 4.8 (1,234) | ⬇ 250K installs</text>
+
+      <g transform="translate(20,120)">
+        <rect width="130" height="36" fill="#28a745" rx="4"/>
+        <text x="65" y="23" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="600">✓ Installed</text>
+      </g>
+      <g transform="translate(160,120)">
+        <rect width="120" height="36" fill="none" stroke="#858585" rx="4"/>
+        <text x="60" y="23" fill="#cccccc" font-size="13" text-anchor="middle">Disable</text>
+      </g>
+
+      <text x="20" y="190" fill="#cccccc" font-size="13" font-weight="600">Autonomous coding agent right in your IDE</text>
+      <text x="20" y="210" fill="#cccccc" font-size="12">Cline can create/edit files, run commands,</text>
+      <text x="20" y="226" fill="#cccccc" font-size="12">and use a browser to handle complex dev tasks.</text>
+
+      <text x="20" y="260" fill="#858585" font-size="11" font-weight="600" letter-spacing="1">CATEGORY</text>
+      <text x="20" y="280" fill="#cccccc" font-size="12">AI Coding Assistants</text>
+
+      <text x="20" y="320" fill="#858585" font-size="11" font-weight="600" letter-spacing="1">VERSION</text>
+      <text x="20" y="340" fill="#cccccc" font-size="12">v3.2.1 — last updated 2 days ago</text>
+    </g>
+  </g>
+
+  <!-- Cline panel opened in main editor -->
+  <g transform="translate(370,32)">
+    <rect width="830" height="32" fill="#2d2d2d"/>
+    <rect width="120" height="32" fill="#1e1e1e"/>
+    <text x="14" y="20" fill="#ffffff" font-size="12">Cline</text>
+    <rect y="32" width="830" height="686" fill="#1e1e1e"/>
+
+    <!-- Cline panel content -->
+    <g transform="translate(40,30)">
+      <!-- Cline avatar -->
+      <g transform="translate(0,0)">
+        <circle cx="20" cy="20" r="20" fill="#1a1a1a" stroke="#7c3aed" stroke-width="2"/>
+        <circle cx="14" cy="16" r="3" fill="#7c3aed"/>
+        <circle cx="26" cy="16" r="3" fill="#7c3aed"/>
+        <path d="M12 26 Q20 32 28 26" stroke="#7c3aed" stroke-width="2" fill="none"/>
+      </g>
+      <text x="55" y="20" fill="#ffffff" font-size="20" font-weight="600">Cline</text>
+      <text x="55" y="40" fill="#858585" font-size="12">AI Software Engineer · Claude 3.5 Sonnet</text>
+    </g>
+
+    <!-- Welcome message -->
+    <g transform="translate(40,100)">
+      <rect width="750" height="80" fill="#262626" rx="8"/>
+      <text x="20" y="30" fill="#ffffff" font-size="14" font-weight="600">👋 Hi! I'm Cline.</text>
+      <text x="20" y="50" fill="#cccccc" font-size="13">I can help you build features, fix bugs, and understand code.</text>
+      <text x="20" y="68" fill="#cccccc" font-size="13">What would you like to work on today?</text>
+    </g>
+
+    <!-- Quick action cards -->
+    <text x="40" y="220" fill="#858585" font-size="12" font-weight="600" letter-spacing="1">QUICK ACTIONS</text>
+    <g transform="translate(40,240)">
+      <rect width="240" height="80" fill="#262626" stroke="#444" rx="8"/>
+      <text x="20" y="30" fill="#ffffff" font-size="13" font-weight="600">📁 Add files to context</text>
+      <text x="20" y="50" fill="#cccccc" font-size="11">Drag files in or use the button</text>
+      <text x="20" y="64" fill="#cccccc" font-size="11">below to include them.</text>
+    </g>
+    <g transform="translate(295,240)">
+      <rect width="240" height="80" fill="#262626" stroke="#444" rx="8"/>
+      <text x="20" y="30" fill="#ffffff" font-size="13" font-weight="600">🚀 Deploy a website</text>
+      <text x="20" y="50" fill="#cccccc" font-size="11">Build and ship a static site</text>
+      <text x="20" y="64" fill="#cccccc" font-size="11">in one prompt.</text>
+    </g>
+    <g transform="translate(550,240)">
+      <rect width="240" height="80" fill="#262626" stroke="#444" rx="8"/>
+      <text x="20" y="30" fill="#ffffff" font-size="13" font-weight="600">🛠 Refactor code</text>
+      <text x="20" y="50" fill="#cccccc" font-size="11">Clean up files, improve</text>
+      <text x="20" y="64" fill="#cccccc" font-size="11">structure, fix issues.</text>
+    </g>
+
+    <!-- Chat input -->
+    <g transform="translate(40,560)">
+      <rect width="750" height="100" fill="#262626" stroke="#444" stroke-width="2" rx="8"/>
+      <text x="20" y="25" fill="#858585" font-size="12" font-weight="600" letter-spacing="1">TYPE YOUR MESSAGE</text>
+      <text x="20" y="55" fill="#858585" font-size="14">Ask Cline to build something...</text>
+      <g transform="translate(20,75)">
+        <circle cx="6" cy="6" r="6" fill="#7c3aed"/>
+        <text x="6" y="10" fill="#ffffff" font-size="8" text-anchor="middle" font-weight="bold">@</text>
+        <text x="20" y="10" fill="#858585" font-size="11">Add context · </text>
+        <text x="110" y="10" fill="#858585" font-size="11">📎 Attach · </text>
+        <text x="180" y="10" fill="#858585" font-size="11">📋 Paste image</text>
+        <circle cx="720" cy="6" r="6" fill="#7c3aed"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Highlight arrow -->
+  <g transform="translate(390,90)">
+    <path d="M 0 0 Q 80 -20 50 30" stroke="#f0b429" stroke-width="3" fill="none"/>
+    <polygon points="45,25 55,30 50,40" fill="#f0b429"/>
+    <text x="100" y="-15" fill="#f0b429" font-size="16" font-weight="700">Click the Cline icon</text>
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg1" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.7">
+      <stop offset="0" stop-color="#4493f8" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#4493f8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Browser chrome -->
+  <rect width="1200" height="750" fill="url(#bg1)"/>
+  <rect width="1200" height="44" fill="#010409" stroke="#30363d"/>
+  <circle cx="22" cy="22" r="6" fill="#ff5f57"/>
+  <circle cx="44" cy="22" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="22" r="6" fill="#28c840"/>
+  <rect x="100" y="10" width="1000" height="24" fill="#0d1117" stroke="#30363d" rx="4"/>
+  <text x="115" y="27" fill="#8b949e" font-size="12">🔒 https://github.com</text>
+  <text x="1080" y="27" fill="#8b949e" font-size="13">☆ ⋮</text>
+
+  <!-- Glow behind content -->
+  <rect y="44" width="1200" height="706" fill="url(#glow)"/>
+
+  <!-- GitHub header -->
+  <g>
+    <rect y="44" width="1200" height="64" fill="#010409" fill-opacity="0.8"/>
+    <line x1="0" y1="108" x2="1200" y2="108" stroke="#30363d"/>
+    <!-- Logo -->
+    <g transform="translate(48,68)">
+      <circle cx="14" cy="14" r="14" fill="#ffffff"/>
+      <path d="M14 6 C9.6 6 6 9.6 6 14 c0 3.5 2.3 6.5 5.5 7.6 .4 .1 .5-.2 .5-.4 v-1.4 c-2.2 .5-2.7-1-2.7-1 -.4-.9-.9-1.2-.9-1.2 -.7-.5 .1-.5 .1-.5 .8.1 1.2.8 1.2.8 .7 1.2 1.9.9 2.4.7 .1-.5 .3-.9.5-1.1 -1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6 .8-2.2 -.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8 .6-.2 1.3-.3 2-.3 s1.4.1 2 .3 c1.5-1 2.2-.8 2.2-.8 .4 1.1 .2 1.9 .1 2.1 .5.6 .8 1.3 .8 2.2 0 3.1-1.9 3.8-3.6 4 .3.3 .6.8 .6 1.6 v2.3 c0 .2 .1.5 .5.4 C19.7 20.5 22 17.5 22 14 22 9.6 18.4 6 14 6z" fill="#0d1117"/>
+    </g>
+    <text x="92" y="82" fill="#ffffff" font-size="20" font-weight="600">GitHub</text>
+
+    <!-- Nav links -->
+    <g fill="#ffffff" font-size="14" font-weight="600">
+      <text x="220" y="82">Product</text>
+      <text x="295" y="82">Solutions</text>
+      <text x="380" y="82">Resources</text>
+      <text x="465" y="82">Open Source</text>
+      <text x="570" y="82">Enterprise</text>
+      <text x="660" y="82">Pricing</text>
+    </g>
+
+    <!-- Right side: search, sign in, sign up -->
+    <g transform="translate(900,64)">
+      <rect width="240" height="28" fill="#0d1117" stroke="#30363d" rx="6"/>
+      <text x="12" y="19" fill="#8b949e" font-size="13">🔍 Search</text>
+    </g>
+    <g transform="translate(1150,64)">
+      <text x="-160" y="18" fill="#ffffff" font-size="14" font-weight="600">Sign in</text>
+      <rect x="-110" y="0" width="80" height="28" fill="#1f883d" rx="6"/>
+      <text x="-70" y="19" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="600">Sign up</text>
+      <circle cx="20" cy="14" r="14" fill="#6e7681"/>
+    </g>
+  </g>
+
+  <!-- Hero content -->
+  <g transform="translate(80,200)">
+    <text fill="#ffffff" font-size="64" font-weight="800" letter-spacing="-1.5">Let's build from here</text>
+    <text y="60" fill="#8b949e" font-size="22">Harnessed for productivity. Designed for collaboration.</text>
+    <text y="88" fill="#8b949e" font-size="22">Celebrated for built-in security. Welcome to the platform developers love.</text>
+
+    <g transform="translate(0,120)">
+      <rect width="280" height="52" fill="#1f883d" rx="6"/>
+      <text x="140" y="33" fill="#ffffff" font-size="18" text-anchor="middle" font-weight="600">Sign up for GitHub</text>
+    </g>
+    <g transform="translate(300,120)">
+      <rect width="280" height="52" fill="none" stroke="#ffffff" stroke-width="1.5" rx="6"/>
+      <text x="140" y="33" fill="#ffffff" font-size="18" text-anchor="middle" font-weight="600">Start a free enterprise trial</text>
+    </g>
+  </g>
+
+  <!-- Arrow pointing to Sign up -->
+  <g transform="translate(1010,170)">
+    <path d="M 0 0 Q -30 -10 -50 30" stroke="#f0b429" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <polygon points="-55,25 -42,32 -50,42" fill="#f0b429"/>
+    <text x="20" y="-5" fill="#f0b429" font-size="20" font-weight="700">Click here to start</text>
+  </g>
+</svg>

@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1200" height="750" fill="#1e1e1e"/>
+  <rect width="1200" height="32" fill="#3c3c3c"/>
+  <text x="14" y="20" fill="#cccccc" font-size="12">● Visual Studio Code</text>
+
+  <!-- Activity bar -->
+  <rect x="0" y="32" width="50" height="718" fill="#333333"/>
+  <g fill="#858585" font-size="22" text-anchor="middle">
+    <text x="25" y="75">📁</text>
+    <text x="25" y="120">🔍</text>
+    <rect x="0" y="155" width="50" height="40" fill="#1e1e1e"/>
+    <rect x="0" y="155" width="3" height="40" fill="#0078d4"/>
+    <text x="25" y="183" fill="#ffffff">⎇</text>
+    <text x="25" y="230">▶</text>
+    <text x="25" y="275">🧩</text>
+  </g>
+
+  <!-- Source control panel -->
+  <g transform="translate(50,32)">
+    <rect width="320" height="718" fill="#252526"/>
+
+    <text x="20" y="35" fill="#cccccc" font-size="13" font-weight="600" letter-spacing="1">SOURCE CONTROL</text>
+
+    <g transform="translate(16,50)">
+      <rect width="288" height="28" fill="#3c3c3c" stroke="#30363d" rx="4"/>
+      <text x="10" y="19" fill="#858585" font-size="13">🔍 Search</text>
+    </g>
+
+    <!-- Commit input area -->
+    <g transform="translate(16,90)">
+      <rect width="288" height="68" fill="#3c3c3c" rx="4"/>
+      <text x="10" y="22" fill="#858585" font-size="12">Message (press Ctrl+Enter to commit)</text>
+      <text x="10" y="48" fill="#ffffff" font-size="13" font-weight="500">Update portfolio tagline styling</text>
+    </g>
+
+    <!-- Action buttons -->
+    <g transform="translate(16,170)">
+      <rect width="138" height="30" fill="#0e639c" rx="4"/>
+      <text x="69" y="20" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">✓ Commit</text>
+      <text x="125" y="20" fill="#ffffff" font-size="11" text-anchor="middle">⌄</text>
+    </g>
+    <g transform="translate(166,170)">
+      <rect width="138" height="30" fill="none" stroke="#858585" stroke-width="1" rx="4"/>
+      <text x="60" y="20" fill="#cccccc" font-size="13" text-anchor="middle">↓ Pull</text>
+      <text x="80" y="20" fill="#cccccc" font-size="11" text-anchor="middle">⌄</text>
+    </g>
+
+    <!-- Changes section -->
+    <text x="20" y="235" fill="#cccccc" font-size="13" font-weight="600">Changes</text>
+    <g transform="translate(50,245)">
+      <text fill="#cccccc" font-size="11" transform="translate(0,12)">2</text>
+    </g>
+
+    <g transform="translate(0,260)">
+      <rect width="320" height="28" fill="#252526"/>
+      <text x="22" y="20" fill="#cccccc" font-size="13">📄 index.html</text>
+      <text x="270" y="20" fill="#e8c547" font-size="14" font-weight="bold">M</text>
+    </g>
+    <g transform="translate(0,288)">
+      <rect width="320" height="28" fill="#252526"/>
+      <text x="22" y="20" fill="#cccccc" font-size="13">🎨 style.css</text>
+      <text x="270" y="20" fill="#e8c547" font-size="14" font-weight="bold">M</text>
+    </g>
+
+    <!-- Staged section -->
+    <g transform="translate(0,340)">
+      <text x="20" fill="#cccccc" font-size="13" font-weight="600">Staged Changes</text>
+      <text x="100" fill="#cccccc" font-size="11">0</text>
+    </g>
+    <text x="35" y="380" fill="#858585" font-size="12" font-style="italic">No staged changes</text>
+
+    <!-- Recent section -->
+    <g transform="translate(0,420)">
+      <text x="20" fill="#cccccc" font-size="13" font-weight="600">Recent</text>
+    </g>
+    <g transform="translate(16,440)">
+      <rect width="288" height="60" fill="#2d2d30" rx="4"/>
+      <g transform="translate(12,15)">
+        <circle cx="6" cy="6" r="6" fill="none" stroke="#4493f8"/>
+        <text x="6" y="10" fill="#4493f8" font-size="8" text-anchor="middle" font-weight="bold">⎇</text>
+      </g>
+      <text x="35" y="22" fill="#ffffff" font-size="13">Initial portfolio site</text>
+      <text x="35" y="40" fill="#858585" font-size="11">jane-doe · 2 minutes ago</text>
+    </g>
+  </g>
+
+  <!-- Editor showing the diff -->
+  <g transform="translate(370,32)">
+    <rect width="830" height="32" fill="#2d2d2d"/>
+    <rect width="140" height="32" fill="#1e1e1e"/>
+    <text x="14" y="20" fill="#ffffff" font-size="12">index.html</text>
+    <circle cx="120" cy="16" r="4" fill="#e8c547"/>
+    <text x="180" y="20" fill="#cccccc" font-size="12">style.css</text>
+    <text x="240" y="20" fill="#cccccc" font-size="12">script.js</text>
+    <rect y="32" width="830" height="686" fill="#1e1e1e"/>
+
+    <!-- Line numbers -->
+    <g fill="#858585" font-size="13" font-family="monospace">
+      <text x="20" y="70">8</text>
+      <text x="20" y="90">9</text>
+      <text x="20" y="110">10</text>
+      <text x="20" y="130">11</text>
+      <text x="20" y="150">12</text>
+      <text x="20" y="170">13</text>
+      <text x="20" y="190">14</text>
+    </g>
+
+    <!-- Diff highlights -->
+    <rect x="40" y="55" width="750" height="20" fill="#f85149" opacity="0.18"/>
+    <rect x="40" y="75" width="750" height="20" fill="#2ea043" opacity="0.18"/>
+    <rect x="40" y="115" width="750" height="20" fill="#2ea043" opacity="0.18"/>
+
+    <g font-size="13" font-family="monospace">
+      <text x="50" y="70" fill="#d4d4d4">  </text><text fill="#569cd6">&lt;h1&gt;</text><text fill="#d4d4d4">Hi, I'm </text><text fill="#ce9178">Alex</text><text fill="#569cd6">&lt;/h1&gt;</text>
+      <text x="50" y="90" fill="#d4d4d4">  </text><text fill="#569cd6">&lt;p</text> <text fill="#9cdcfe">class</text>=<text fill="#ce9178">"tagline"</text><text fill="#569cd6">&gt;</text><text fill="#d4d4d4">Web Developer &amp; Designer</text><text fill="#569cd6">&lt;/p&gt;</text>
+      <text x="50" y="130" fill="#6a9955">  /* New: styling for the tagline */</text>
+      <text x="50" y="150" fill="#d4d4d4">  </text><text fill="#d4d4d4">.tagline { color: #4f46e5; }</text>
+    </g>
+
+    <!-- Diff indicator (left rail) -->
+    <rect x="40" y="55" width="3" height="20" fill="#f85149"/>
+    <rect x="40" y="75" width="3" height="20" fill="#2ea043"/>
+    <rect x="40" y="115" width="3" height="20" fill="#2ea043"/>
+  </g>
+
+  <!-- Bottom status bar -->
+  <rect y="718" width="1200" height="32" fill="#0078d4"/>
+  <g fill="#ffffff" font-size="12">
+    <text x="14" y="738">⎇ main</text>
+    <text x="80" y="738">↓ 0 ↑ 1</text>
+    <text x="160" y="738">⚠ 0 ⓘ 0</text>
+    <text x="1186" y="738" text-anchor="end">HTML</text>
+  </g>
+
+  <!-- Arrow + callout -->
+  <g transform="translate(390, 130)">
+    <path d="M 0 0 Q 60 -20 30 30" stroke="#f0b429" stroke-width="3" fill="none"/>
+    <polygon points="25,25 35,30 30,40" fill="#f0b429"/>
+    <text x="50" y="-10" fill="#f0b429" font-size="14" font-weight="700">Type commit message</text>
+    <text x="50" y="8" fill="#f0b429" font-size="14" font-weight="700">and click ✓ Commit</text>
+  </g>
+</svg>

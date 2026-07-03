@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1200" height="750" fill="#0a0a0a"/>
+
+  <rect width="1200" height="36" fill="#0d0d0d"/>
+  <circle cx="20" cy="18" r="6" fill="#ff5f57"/>
+  <circle cx="40" cy="18" r="6" fill="#febc2e"/>
+  <circle cx="60" cy="18" r="6" fill="#28c840"/>
+  <text x="600" y="22" fill="#cccccc" font-size="13" text-anchor="middle">MINGW64:/c/Users/jane/my-portfolio (master)</text>
+
+  <g transform="translate(40,80)">
+    <text fill="#7dd3fc" font-size="18" font-family="Consolas, monospace">$</text>
+    <text x="25" fill="#86efac" font-size="18" font-weight="bold" font-family="Consolas, monospace">git add .</text>
+
+    <text y="45" fill="#7dd3fc" font-size="18" font-family="Consolas, monospace">$</text>
+    <text x="25" y="45" fill="#86efac" font-size="18" font-weight="bold" font-family="Consolas, monospace">git commit -m "Initial portfolio site"</text>
+
+    <text y="80" fill="#cccccc" font-size="18" font-family="Consolas, monospace">[master (root-commit) a1b2c3d] Initial portfolio site</text>
+    <text y="110" fill="#86efac" font-size="18" font-family="Consolas, monospace"> 3 files changed, 142 insertions(+)</text>
+    <text y="140" fill="#86efac" font-size="18" font-family="Consolas, monospace"> create mode 100644 index.html</text>
+    <text y="170" fill="#86efac" font-size="18" font-family="Consolas, monospace"> create mode 100644 style.css</text>
+    <text y="200" fill="#86efac" font-size="18" font-family="Consolas, monospace"> create mode 100644 script.js</text>
+
+    <text y="255" fill="#7dd3fc" font-size="18" font-family="Consolas, monospace">$</text>
+    <text x="25" y="255" fill="#86efac" font-size="18" font-weight="bold" font-family="Consolas, monospace">git log --oneline</text>
+
+    <text y="290" fill="#f0b429" font-size="18" font-family="Consolas, monospace">a1b2c3d (HEAD -&gt; master) Initial portfolio site</text>
+
+    <text y="355" fill="#7dd3fc" font-size="18" font-family="Consolas, monospace">$</text>
+    <text x="25" y="355" fill="#ffffff" font-size="18" font-family="Consolas, monospace">git status</text>
+    <text y="390" fill="#86efac" font-size="18" font-family="Consolas, monospace">On branch master</text>
+    <text y="420" fill="#86efac" font-size="18" font-family="Consolas, monospace">nothing to commit, working tree clean</text>
+
+    <text y="490" fill="#7dd3fc" font-size="18" font-family="Consolas, monospace">$</text>
+    <text x="25" y="490" fill="#ffffff" font-size="18" font-family="Consolas, monospace">▌</text>
+  </g>
+
+  <!-- Highlight box around the two commands -->
+  <g transform="translate(28, 78)">
+    <rect width="500" height="80" fill="none" stroke="#f0b429" stroke-width="3" rx="6"/>
+  </g>
+
+  <!-- Arrow callout -->
+  <g transform="translate(560, 110)">
+    <text fill="#f0b429" font-size="20" font-weight="700">Two commands:</text>
+    <text y="28" fill="#f0b429" font-size="16">① Stage files</text>
+    <text y="50" fill="#f0b429" font-size="16">② Save snapshot</text>
+  </g>
+</svg>

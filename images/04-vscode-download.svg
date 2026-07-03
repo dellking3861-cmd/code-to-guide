@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="vsbg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#0078d4"/>
+      <stop offset="1" stop-color="#005a9e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="#ffffff"/>
+  <rect width="1200" height="44" fill="#f3f4f6"/>
+  <circle cx="22" cy="22" r="6" fill="#ff5f57"/>
+  <circle cx="44" cy="22" r="6" fill="#febc2e"/>
+  <circle cx="66" cy="22" r="6" fill="#28c840"/>
+  <rect x="100" y="10" width="1000" height="24" fill="#ffffff" stroke="#d1d9e0" rx="4"/>
+  <text x="115" y="27" fill="#656d76" font-size="12">🔒 https://code.visualstudio.com</text>
+
+  <!-- VS Code nav -->
+  <rect y="44" width="1200" height="60" fill="#ffffff" stroke="#d1d9e0"/>
+  <g transform="translate(48,64)">
+    <path d="M0 12 L9 0 L18 12 L9 24 Z" fill="#0078d4"/>
+    <text x="28" y="20" fill="#1f2328" font-size="18" font-weight="600">Visual Studio Code</text>
+  </g>
+  <g fill="#1f2328" font-size="14" font-weight="500">
+    <text x="280" y="80">Docs</text>
+    <text x="330" y="80">Updates</text>
+    <text x="410" y="80">Blog</text>
+    <text x="470" y="80">API</text>
+    <text x="510" y="80">Extensions</text>
+    <text x="610" y="80">FAQ</text>
+    <text x="660" y="80">Learn</text>
+  </g>
+  <g transform="translate(960,58)">
+    <rect width="80" height="32" fill="none" stroke="#1f2328" rx="6"/>
+    <text x="40" y="21" fill="#1f2328" font-size="13" text-anchor="middle">Search</text>
+    <rect x="100" y="0" width="60" height="32" fill="#1f883d" rx="6"/>
+    <text x="130" y="21" fill="#ffffff" font-size="13" text-anchor="middle" font-weight="600">Download</text>
+  </g>
+
+  <!-- Hero -->
+  <g transform="translate(80,160)">
+    <text fill="#1f2328" font-size="60" font-weight="800" letter-spacing="-1.5">Code editing.</text>
+    <text y="60" fill="#1f2328" font-size="60" font-weight="800" letter-spacing="-1.5">Redefined.</text>
+    <text y="110" fill="#656d76" font-size="18">Free. Built on open source. Runs everywhere.</text>
+
+    <!-- Download buttons -->
+    <g transform="translate(0,160)">
+      <rect width="220" height="68" fill="#0078d4" rx="8"/>
+      <text x="110" y="30" fill="#ffffff" font-size="14" text-anchor="middle">⬇</text>
+      <text x="110" y="55" fill="#ffffff" font-size="15" text-anchor="middle" font-weight="600">Download for Windows</text>
+    </g>
+    <g transform="translate(240,160)">
+      <rect width="200" height="68" fill="none" stroke="#1f2328" stroke-width="1.5" rx="8"/>
+      <text x="100" y="30" fill="#1f2328" font-size="14" text-anchor="middle">⬇</text>
+      <text x="100" y="55" fill="#1f2328" font-size="15" text-anchor="middle" font-weight="600">.exe x64</text>
+    </g>
+    <g transform="translate(0,250)">
+      <text fill="#656d76" font-size="13">By downloading, you agree to the license terms and privacy statement.</text>
+    </g>
+  </g>
+
+  <!-- VS Code screenshot on the right -->
+  <g transform="translate(700,140)">
+    <rect width="440" height="380" fill="#1e1e1e" rx="8"/>
+    <rect width="440" height="28" fill="#2d2d2d" rx="8"/>
+    <rect y="20" width="440" height="8" fill="#2d2d2d"/>
+    <circle cx="14" cy="14" r="4" fill="#ff5f57"/>
+    <circle cx="28" cy="14" r="4" fill="#febc2e"/>
+    <circle cx="42" cy="14" r="4" fill="#28c840"/>
+    <rect x="0" y="28" width="40" height="352" fill="#333"/>
+    <g fill="#858585" font-size="14" text-anchor="middle">
+      <text x="20" y="60">📁</text>
+      <text x="20" y="90">🔍</text>
+      <text x="20" y="120">⎇</text>
+      <text x="20" y="150">▶</text>
+    </g>
+    <text x="60" y="48" fill="#cccccc" font-size="11" font-family="monospace">index.html</text>
+    <g font-family="monospace" font-size="11">
+      <text x="60" y="75" fill="#569cd6">&lt;html&gt;</text>
+      <text x="60" y="95" fill="#569cd6">&lt;head&gt;</text>
+      <text x="60" y="115" fill="#ce9178">  &lt;title&gt;My Portfolio&lt;/title&gt;</text>
+      <text x="60" y="135" fill="#569cd6">&lt;/head&gt;</text>
+      <text x="60" y="155" fill="#569cd6">&lt;body&gt;</text>
+      <text x="60" y="175" fill="#d4d4d4">  &lt;h1&gt;Hello World&lt;/h1&gt;</text>
+      <text x="60" y="195" fill="#569cd6">&lt;/body&gt;</text>
+      <text x="60" y="215" fill="#569cd6">&lt;/html&gt;</text>
+    </g>
+  </g>
+
+  <!-- Arrow -->
+  <g transform="translate(360,460)">
+    <path d="M 0 0 Q -40 -30 -100 0" stroke="#f0b429" stroke-width="3" fill="none"/>
+    <polygon points="-105,-5 -95,0 -100,10" fill="#f0b429"/>
+    <text x="-50" y="-40" fill="#f0b429" font-size="18" font-weight="700">Download &amp; install</text>
+  </g>
+</svg>

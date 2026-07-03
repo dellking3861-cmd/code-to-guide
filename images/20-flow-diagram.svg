@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="flowbg" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="500" fill="url(#flowbg)"/>
+
+  <text x="600" y="60" fill="#ffffff" font-size="32" text-anchor="middle" font-weight="700">Your Continuous Deployment Pipeline</text>
+  <text x="600" y="92" fill="#a3a3a3" font-size="16" text-anchor="middle">Every push to GitHub triggers a new production deploy automatically</text>
+
+  <!-- Step 1: VS Code -->
+  <g transform="translate(80,180)">
+    <rect width="200" height="160" fill="#1a1a1a" stroke="#444" rx="12"/>
+    <g transform="translate(80,30)">
+      <rect width="40" height="40" fill="#0078d4" rx="8"/>
+      <text x="20" y="28" fill="#ffffff" font-size="20" text-anchor="middle" font-weight="bold">VS</text>
+    </g>
+    <text x="100" y="100" fill="#ffffff" font-size="18" text-anchor="middle" font-weight="600">VS Code</text>
+    <text x="100" y="125" fill="#a3a3a3" font-size="13" text-anchor="middle">Edit your code</text>
+    <text x="100" y="145" fill="#a3a3a3" font-size="13" text-anchor="middle">commit &amp; push</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <line x1="290" y1="260" x2="370" y2="260" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <text x="330" y="245" fill="#a3a3a3" font-size="11" text-anchor="middle">git push</text>
+
+  <!-- Step 2: GitHub -->
+  <g transform="translate(380,180)">
+    <rect width="200" height="160" fill="#1a1a1a" stroke="#444" rx="12"/>
+    <g transform="translate(80,30)">
+      <circle cx="20" cy="20" r="20" fill="#ffffff"/>
+      <path d="M20 8 C14 8 9 13 9 19 c0 4.8 3.2 8.8 7.6 10.2 .5.1 .7-.2 .7-.5 v-1.8 c-2.7.6-3.3-1.3-3.3-1.3 -.5-1.1-1.1-1.4-1.1-1.4 -.9-.6 .1-.6 .1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8 .1-.6 .4-1.1 .6-1.3 -2.2-.3-4.4-1.1-4.4-4.7 0-1 .4-1.9 1-2.6 -.1-.3-.4-1.2 .1-2.5 0 0 .8-.3 2.7 1 .8-.2 1.6-.3 2.4-.3 .8 0 1.6.1 2.4.3 1.9-1.3 2.7-1 2.7-1 .5 1.3 .2 2.2.1 2.5 .6.7 1 1.6 1 2.6 0 3.7-2.3 4.5-4.4 4.7 .4.3 .6.9 .6 1.8 v2.7 c0 .3 .2.6.7.5 4.4-1.4 7.6-5.4 7.6-10.2 0-6-5-11-11-11z" fill="#0d1117"/>
+    </g>
+    <text x="100" y="100" fill="#ffffff" font-size="18" text-anchor="middle" font-weight="600">GitHub</text>
+    <text x="100" y="125" fill="#a3a3a3" font-size="13" text-anchor="middle">Stores your code</text>
+    <text x="100" y="145" fill="#a3a3a3" font-size="13" text-anchor="middle">version history</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <line x1="590" y1="260" x2="670" y2="260" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <text x="630" y="245" fill="#a3a3a3" font-size="11" text-anchor="middle">webhook</text>
+
+  <!-- Step 3: Vercel -->
+  <g transform="translate(680,180)">
+    <rect width="200" height="160" fill="#1a1a1a" stroke="#444" rx="12"/>
+    <g transform="translate(80,30)">
+      <polygon points="20,0 40,32 0,32" fill="#ffffff"/>
+    </g>
+    <text x="100" y="100" fill="#ffffff" font-size="18" text-anchor="middle" font-weight="600">Vercel</text>
+    <text x="100" y="125" fill="#a3a3a3" font-size="13" text-anchor="middle">Builds &amp; deploys</text>
+    <text x="100" y="145" fill="#a3a3a3" font-size="13" text-anchor="middle">in seconds</text>
+  </g>
+
+  <!-- Arrow 3 -->
+  <line x1="890" y1="260" x2="970" y2="260" stroke="#7c3aed" stroke-width="3" marker-end="url(#arrowhead)"/>
+  <text x="930" y="245" fill="#a3a3a3" font-size="11" text-anchor="middle">CDN</text>
+
+  <!-- Step 4: Live -->
+  <g transform="translate(980,180)">
+    <rect width="200" height="160" fill="#1a1a1a" stroke="#3fb950" stroke-width="2" rx="12"/>
+    <g transform="translate(80,30)">
+      <circle cx="20" cy="20" r="20" fill="#3fb950"/>
+      <text x="20" y="28" fill="#ffffff" font-size="22" text-anchor="middle" font-weight="bold">🌐</text>
+    </g>
+    <text x="100" y="100" fill="#ffffff" font-size="18" text-anchor="middle" font-weight="600">Live Site</text>
+    <text x="100" y="125" fill="#a3a3a3" font-size="13" text-anchor="middle">Public URL</text>
+    <text x="100" y="145" fill="#7ee787" font-size="12" text-anchor="middle" font-weight="600">vercel.app</text>
+  </g>
+
+  <!-- Stats at bottom -->
+  <g transform="translate(60,400)">
+    <rect width="1080" height="60" fill="#1a1a1a" stroke="#333" rx="8"/>
+    <text x="180" y="38" fill="#a3a3a3" font-size="14" text-anchor="middle">⏱ Average deploy time</text>
+    <text x="180" y="20" fill="#7ee787" font-size="20" text-anchor="middle" font-weight="700">10s</text>
+
+    <text x="540" y="38" fill="#a3a3a3" font-size="14" text-anchor="middle">🌍 Edge locations</text>
+    <text x="540" y="20" fill="#7ee787" font-size="20" text-anchor="middle" font-weight="700">100+</text>
+
+    <text x="900" y="38" fill="#a3a3a3" font-size="14" text-anchor="middle">💰 Free tier cost</text>
+    <text x="900" y="20" fill="#7ee787" font-size="20" text-anchor="middle" font-weight="700">$0</text>
+  </g>
+</svg>

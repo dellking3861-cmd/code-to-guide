@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <rect width="1200" height="750" fill="#000000"/>
+
+  <rect width="1200" height="60" fill="#0a0a0a" stroke="#1f1f1f"/>
+  <g transform="translate(48,18)">
+    <polygon points="0,12 12,0 24,12 12,24" fill="#ffffff"/>
+    <text x="36" y="20" fill="#ffffff" font-size="20" font-weight="700">Vercel</text>
+  </g>
+  <g transform="translate(1050,14)">
+    <circle cx="22" cy="22" r="22" fill="#3a3a3a"/>
+    <text x="22" y="28" fill="#ffffff" font-size="14" text-anchor="middle">JD</text>
+  </g>
+
+  <g transform="translate(80,90)">
+    <text x="0" y="20" fill="#a3a3a3" font-size="13">Projects / jane-doe / my-portfolio /</text>
+    <text x="280" y="20" fill="#ffffff" font-size="13" font-weight="600">Configure</text>
+
+    <text x="0" y="65" fill="#ffffff" font-size="32" font-weight="700">Configure Project</text>
+
+    <!-- Project Name -->
+    <g transform="translate(0,110)">
+      <text fill="#a3a3a3" font-size="12" font-weight="600" letter-spacing="1">PROJECT NAME</text>
+      <g transform="translate(0,12)">
+        <rect width="500" height="44" fill="#1a1a1a" stroke="#333" rx="6"/>
+        <text x="16" y="28" fill="#ffffff" font-size="15">my-portfolio</text>
+      </g>
+      <text y="78" fill="#a3a3a3" font-size="12">A unique name for your project on Vercel.</text>
+    </g>
+
+    <!-- Framework Preset -->
+    <g transform="translate(0,220)">
+      <text fill="#a3a3a3" font-size="12" font-weight="600" letter-spacing="1">FRAMEWORK PRESET</text>
+      <g transform="translate(0,12)">
+        <rect width="500" height="44" fill="#1a1a1a" stroke="#f0b429" stroke-width="3" rx="6"/>
+        <text x="16" y="28" fill="#ffffff" font-size="15">Other</text>
+        <text x="475" y="28" fill="#a3a3a3" font-size="14" text-anchor="end">⌄</text>
+      </g>
+      <text y="78" fill="#a3a3a3" font-size="12">No framework detected. Static HTML/CSS/JS will be served as-is.</text>
+    </g>
+
+    <!-- Root Directory -->
+    <g transform="translate(0,330)">
+      <text fill="#a3a3a3" font-size="12" font-weight="600" letter-spacing="1">ROOT DIRECTORY</text>
+      <g transform="translate(0,12)">
+        <rect width="500" height="44" fill="#1a1a1a" stroke="#333" rx="6"/>
+        <text x="16" y="28" fill="#ffffff" font-size="15">./</text>
+        <text x="475" y="28" fill="#a3a3a3" font-size="14" text-anchor="end">⌄</text>
+      </g>
+    </g>
+
+    <!-- Build & Output -->
+    <g transform="translate(0,420)">
+      <text fill="#a3a3a3" font-size="12" font-weight="600" letter-spacing="1">BUILD &amp; OUTPUT SETTINGS</text>
+      <g transform="translate(0,18)">
+        <text fill="#a3a3a3" font-size="11" font-weight="600">BUILD COMMAND</text>
+        <rect y="8" width="240" height="36" fill="#0a0a0a" stroke="#222" rx="6"/>
+        <text x="14" y="32" fill="#666666" font-size="13" font-style="italic">Leave empty</text>
+
+        <text x="260" fill="#a3a3a3" font-size="11" font-weight="600">OUTPUT DIRECTORY</text>
+        <rect x="260" y="8" width="240" height="36" fill="#0a0a0a" stroke="#222" rx="6"/>
+        <text x="274" y="32" fill="#666666" font-size="13" font-style="italic">Leave empty</text>
+      </g>
+      <text y="76" fill="#a3a3a3" font-size="11">Override the defaults only if you have a build step.</text>
+    </g>
+
+    <!-- Deploy button -->
+    <g transform="translate(0,560)">
+      <rect width="220" height="52" fill="#ffffff" rx="6"/>
+      <text x="110" y="32" fill="#000000" font-size="16" text-anchor="middle" font-weight="600">⚡ Deploy</text>
+    </g>
+  </g>
+
+  <!-- Right info panel -->
+  <g transform="translate(720,110)">
+    <rect width="400" height="500" fill="#0a0a0a" stroke="#1f1f1f" rx="8"/>
+
+    <g transform="translate(20,30)">
+      <text fill="#ffffff" font-size="15" font-weight="600">⚡ Instant Deploy</text>
+      <text y="26" fill="#a3a3a3" font-size="13">Your site will be live in seconds.</text>
+    </g>
+
+    <g transform="translate(20,90)">
+      <rect width="360" height="120" fill="#1a1a1a" stroke="#1a6b3a" rx="6"/>
+      <g transform="translate(20,20)">
+        <circle cx="14" cy="14" r="14" fill="#1a6b3a"/>
+        <text x="14" y="20" fill="#ffffff" font-size="14" text-anchor="middle" font-weight="bold">✓</text>
+      </g>
+      <text x="60" y="32" fill="#3fb950" font-size="14" font-weight="600">All checks passed</text>
+      <g font-size="12" fill="#cccccc">
+        <text x="20" y="60">✓ Repository ready</text>
+        <text x="20" y="80">✓ No build required</text>
+        <text x="20" y="100">✓ No environment variables needed</text>
+      </g>
+    </g>
+
+    <g transform="translate(20,240)">
+      <text fill="#ffffff" font-size="14" font-weight="600">What "Other" does:</text>
+      <g font-size="12" fill="#cccccc" transform="translate(0,30)">
+        <text>• Serves your files as a static site</text>
+        <text y="22">• No bundling, no transpilation</text>
+        <text y="44">• Perfect for plain HTML/CSS/JS</text>
+        <text y="66">• Free SSL &amp; global CDN included</text>
+      </g>
+    </g>
+
+    <g transform="translate(20,400)">
+      <rect width="360" height="80" fill="#1a1a1a" rx="6"/>
+      <text x="20" y="28" fill="#ffffff" font-size="13" font-weight="600">📊 Estimated time</text>
+      <text x="20" y="52" fill="#a3a3a3" font-size="12">Deployments typically complete in</text>
+      <text x="20" y="68" fill="#7ee787" font-size="20" font-weight="700">5–15 seconds</text>
+    </g>
+  </g>
+
+  <!-- Highlights -->
+  <g transform="translate(80, 320)">
+    <path d="M 0 0 Q 80 -30 30 30" stroke="#f0b429" stroke-width="3" fill="none"/>
+    <polygon points="25,25 35,30 30,40" fill="#f0b429"/>
+    <text x="100" y="-15" fill="#f0b429" font-size="16" font-weight="700">Set Framework to "Other"</text>
+  </g>
+  <g transform="translate(80, 600)">
+    <path d="M 0 0 Q 50 -20 0 20" stroke="#f0b429" stroke-width="3" fill="none"/>
+    <polygon points="-5,15 5,20 0,30" fill="#f0b429"/>
+    <text x="60" y="-5" fill="#f0b429" font-size="16" font-weight="700">Click Deploy</text>
+  </g>
+</svg>
